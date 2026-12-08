@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CV · Lorenzo Froidure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500&amp;family=JetBrains+Mono:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="cv.css"/>
+  <style>
+    html, body { margin: 0; background: #050505; }
+    body { min-height: 100vh; display: flex; justify-content: center; align-items: flex-start; padding: 24px 0; }
+    @page { size: A4; margin: 0; }
+    @media print {
+      body { padding: 0; display: block; }
+      .cv-sheet { width: 210mm; height: 296.8mm; }
+    }
+  </style>
+</head>
+<body>
+<!-- Contenu identique à la section CV de index.html : si tu modifies l'un, modifie l'autre puis régénère cv.pdf -->
+          <div class="cv-sheet">
+            <aside class="cvs-side">
+              <div class="cvs-mono">LF</div>
+
+              <div class="cvs-block">
+                <h3 class="cvs-h">Coordonnées</h3>
+                <ul class="cvs-contact">
+                  <li><i data-lucide="phone"></i><span>07 54 37 32 43</span></li>
+                  <li><i data-lucide="mail"></i><span>lorenzo.froidure1@gmail.com</span></li>
+                  <li><i data-lucide="map-pin"></i><span>Saint-Léger-lès-Domart</span></li>
+                  <li><i data-lucide="car"></i><span>Permis B</span></li>
+                </ul>
+              </div>
+
+              <div class="cvs-block">
+                <h3 class="cvs-h">Langues</h3>
+                <div class="cvs-lang"><span>Français <em>natif</em></span><span class="cvs-bar"><span style="width:100%"></span></span></div>
+                <div class="cvs-lang"><span>Anglais</span><span class="cvs-bar"><span style="width:70%"></span></span></div>
+                <div class="cvs-lang"><span>Espagnol</span><span class="cvs-bar"><span style="width:40%"></span></span></div>
+              </div>
+
+              <div class="cvs-block">
+                <h3 class="cvs-h">Compétences</h3>
+                <dl class="cvs-skills">
+                  <dt>Langages</dt><dd>Python, HTML/CSS, JavaScript, C/C++, Bash</dd>
+                  <dt>Réseaux &amp; sécurité</dt><dd>Wireshark, Nmap, SQLMap, Nikto</dd>
+                  <dt>Matériel &amp; outils</dt><dd>Arduino, Raspberry Pi, Cisco, SSH, FTP</dd>
+                  <dt>Logiciels</dt><dd>VS Code, SolidWorks, Excel, Canva</dd>
+                  <dt>Fabrication</dt><dd>Impression 3D &amp; découpe laser</dd>
+                </dl>
+              </div>
+
+              <div class="cvs-block">
+                <h3 class="cvs-h">Qualités</h3>
+                <div class="cvs-chips"><span>Sérieux</span><span>Autonome</span><span>Créatif</span></div>
+              </div>
+            </aside>
+
+            <div class="cvs-main">
+              <header class="cvs-head">
+                <h2 class="cvs-name">LORENZO<br/>FROIDURE<span class="cvs-dot">.</span></h2>
+                <div class="cvs-divider"></div>
+                <p class="cvs-role">Étudiant en <strong>BTS SIO</strong> · 1re année</p>
+              </header>
+
+              <section class="cvs-sec">
+                <h3 class="cvs-title"><span>01</span> Profil</h3>
+                <p class="cvs-text">Étudiant en 1re année de BTS SIO, titulaire d'un bac STI2D SIN. Passionné par les systèmes, la programmation et la sécurité, je veux me spécialiser dans les réseaux et la cybersécurité.</p>
+              </section>
+
+              <section class="cvs-sec">
+                <h3 class="cvs-title"><span>02</span> Formation</h3>
+                <div class="cvs-item">
+                  <div class="cvs-item-top"><h4>BTS SIO · 1re année</h4><span class="cvs-date">2026 – 2027</span></div>
+                  <p class="cvs-where">Services Informatiques aux Organisations · En cours</p>
+                </div>
+                <div class="cvs-item">
+                  <div class="cvs-item-top"><h4>Baccalauréat STI2D · spécialité SIN</h4><span class="cvs-date">Obtenu en 2026</span></div>
+                  <p class="cvs-where">Lycée Polyvalent de l'Authie</p>
+                  <ul class="cvs-list">
+                    <li>Projets techniques et informatiques, en autonomie et en équipe</li>
+                  </ul>
+                </div>
+              </section>
+
+              <section class="cvs-sec">
+                <h3 class="cvs-title"><span>03</span> Projet</h3>
+                <div class="cvs-item">
+                  <div class="cvs-item-top"><h4>E-Bench · banc connecté urbain autonome</h4><span class="cvs-date">2 ans de R&amp;D</span></div>
+                  <p class="cvs-where">Projet FAR, de la maquette au modèle réel à l'échelle 1:1</p>
+                  <ul class="cvs-list">
+                    <li>Électronique, IoT et C++ ; affichage LCD piloté par Raspberry Pi</li>
+                    <li>Modélisation 3D sur SolidWorks, ossature bois à l'échelle 1:1</li>
+                    <li>Centrale solaire autonome 500 W, batterie 100 Ah, régulation MPPT</li>
+                  </ul>
+                  <div class="cvs-awards">
+                    <span class="cvs-award cvs-award--gold">🏆 1re place · Olympiades OSI, Taille Réelle</span>
+                    <span class="cvs-award">🥉 3e place · Olympiades OSI, Maquette</span>
+                  </div>
+                </div>
+              </section>
+
+              <section class="cvs-sec">
+                <h3 class="cvs-title"><span>04</span> Stages</h3>
+                <div class="cvs-item">
+                  <div class="cvs-item-top"><h4>Stage · Salon de coiffure</h4><span class="cvs-date">2023 – 2024</span></div>
+                  <p class="cvs-where">Stage de lycée</p>
+                  <ul class="cvs-list">
+                    <li>Accueil de la clientèle, relation client et travail en équipe</li>
+                  </ul>
+                </div>
+                <div class="cvs-item">
+                  <div class="cvs-item-top"><h4>Stage · Garage automobile</h4><span class="cvs-date">2022 – 2023</span></div>
+                  <p class="cvs-where">Stage de 3e, au collège</p>
+                  <ul class="cvs-list">
+                    <li>Découverte de l'atelier : entretien et diagnostic des véhicules</li>
+                  </ul>
+                </div>
+              </section>
+
+              <footer class="cvs-foot">
+                <span>Portfolio · Lorenzo Froidure</span>
+                <span class="cvs-foot-dot"></span>
+                <span>BTS SIO</span>
+              </footer>
+            </div>
+          </div>
+
+  <script src="lucide.min.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
