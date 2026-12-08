@@ -22,5 +22,5 @@ bash
 git clone https://github.com/discordtokendiscord-dev/XXX-Portfolio.git
 
 
-Ouvrir ensuite index.html dans un navigateur.
+Ouvrir ensuite index.html dans un navigateur : https://discordtokendiscord-dev.github.io/XXX-Portofolio/
 
